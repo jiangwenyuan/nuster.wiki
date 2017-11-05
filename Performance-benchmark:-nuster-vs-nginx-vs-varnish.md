@@ -381,16 +381,16 @@ Hello World
 ```
 
 Benchmark
----------
+=========
 
     wrk -c CONN -d 30 -t 100 http://HOST:PORT/FILE
 
 Results
--------
+=======
 
 RPS
 
-### wrk on server129, cache servers on server130, 1Gbps bandwidth
+## wrk on server129, cache servers on server130, 1Gbps bandwidth
 
 data size       | CONN | nuster, 1core | nuster, 12cores | nginx, 1core | nginx, 12cores | varnish
 ---------       | ---- | ------------- | --------------- | ------------ | -------------- | -------
@@ -411,7 +411,7 @@ data size       | CONN | nuster, 1core | nuster, 12cores | nginx, 1core | nginx,
 
 I did the test again with `wrk` on server130 using 127.0.0.1 since I do not have a 10Gbps network
 
-### wrk and cache servers on same host, server130, use 127.0.0.1
+## wrk and cache servers on same host, server130, use 127.0.0.1
 
 data size       | CONN  | nuster, 1core | nuster, 12cores | nginx, 1core | nginx, 12cores | varnish
 ---------       | ----  | ------------- | --------------- | ------------ | -------------- | -------

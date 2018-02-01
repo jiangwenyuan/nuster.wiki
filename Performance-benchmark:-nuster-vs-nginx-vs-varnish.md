@@ -34,7 +34,7 @@ Server     | port | app
 10.0.0.129 | 8080 | nginx, origin web server
 10.0.0.130 |      | wrk
 10.0.0.130 | 8080 | nuster, 1 core
-10.0.0.130 | 8081 | nuster, all cores, private cache
+10.0.0.130 | 8081 | nuster, all cores
 10.0.0.130 | 8082 | nginx, 1 core
 10.0.0.130 | 8083 | nginx, all cores
 10.0.0.130 | 8084 | varnish, all cores

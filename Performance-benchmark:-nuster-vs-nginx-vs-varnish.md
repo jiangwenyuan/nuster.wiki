@@ -11,11 +11,13 @@ and nearly two times faster than nginx and three times faster than varnish when 
 
 Here is the result when request `/helloworld` URL containing `hello world` data.
 
-data size       | CONN | nuster, 1core | nuster, 12cores | nginx, 1core | nginx, 12cores | varnish
----------       | ---- | ------------- | --------------- | ------------ | -------------- | -------
-12(hello world) | 1000 | 95359         | 357013          | 33454        | 214217         | 133094
+data size       | CONN | nuster, 1core | nuster, 12cores | nginx, 1core | nginx, 12cores | varnish | squid
+---------       | ---- | ------------- | --------------- | ------------ | -------------- | ------- | -----
+12(hello world) | 1000 | 95359         | 357013          | 33454        | 214217         | 133094  | 80010
 
 For those super impatient, you can see the full results [here](#results)
+
+squid test is [here](https://github.com/jiangwenyuan/nuster/wiki/Web-cache-server-performance-benchmark:-nuster-vs-squid)
 
 Any parameter tuning suggestions are welcomed!
 

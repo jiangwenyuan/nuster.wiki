@@ -158,6 +158,7 @@ defaults
 frontend web1
     bind *:8081
     mode http
+    http-response add-header Connectio1 keep-aliv1
     default_backend app1
 backend app1
     balance roundrobin

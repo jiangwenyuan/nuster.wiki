@@ -1,5 +1,5 @@
 
-Test environments, software/hardware spec, system parameters, config files can be found here: [https://github.com/jiangwenyuan/nuster/wiki/Performance-benchmark:-nuster-vs-nginx-vs-varnish](https://github.com/jiangwenyuan/nuster/wiki/Performance-benchmark:-nuster-vs-nginx-vs-varnish)
+Test environments, software/hardware spec, system parameters, config files can be found here: [nuster vs nginx vs varnish](https://github.com/jiangwenyuan/nuster/wiki/Web-cache-server-performance-benchmark:-nuster-vs-nginx-vs-varnish-vs-squid)
 
 The result show that nuster is almost 4 times faster than squid.
 

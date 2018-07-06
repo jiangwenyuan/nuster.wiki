@@ -10,6 +10,25 @@ It supports headers, cookies, so you can store per-user data to same endpoint.
 * Support any kind of data
 * Support all programming languages as long as HTTP is supported
 
+## Setup
+
+### Build
+
+See [[ Getting Started | Getting-Started ]]
+
+### Config
+
+```
+global
+    nuster nosql on data-size 200m
+frontend fe
+    bind *:8080
+    default_backend be
+backend be
+    nuster nosql on
+    nuster rule r1 ttl 3600
+```
+
 ## Basic Operations
 
 ### Set

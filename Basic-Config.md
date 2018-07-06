@@ -1,3 +1,26 @@
+Config file looks like
+
+```
+global
+    nuster cache on data-size 100m uri /_nuster
+    nuster nosql on data-size 200m
+defaults
+    mode http
+frontend fe
+    bind *:8080
+    #bind *:4433 ssl crt example.com.pem alpn h2,http/1.1
+    use_backend be2 if { path_beg /_kv/ }
+    default_backend be1
+backend be1
+    nuster cache on
+    nuster rule img ttl 1d if { path_beg /img/ }
+    nuster rule api ttl 30s if { path /api/some/api }
+    server s1 127.0.0.1:8081
+    server s2 127.0.0.1:8082
+backend be2
+    nuster nosql on
+    nuster rule r1 ttl 3600
+```
 
 There are four basic `section`s: `global`, `defaults`, `frontend` and `backend`.
 
@@ -14,6 +37,6 @@ There are four basic `section`s: `global`, `defaults`, `frontend` and `backend`.
   * `nuster cache on` or `nuster nosql on` must be declared in this section
   * `nuster rule` must be declared here
 
-You can define multiple `frontend` or `backend` sections. If `nuster cache|nosql off` is declared or no `nuster cache|nosql on|off` declared, nuster acts just like HAProxy, as a TCP and HTTP load balancer.
+You can define multiple `frontend` or `backend` sections.
 
 You can find HAProxy documentation in `/doc`, and [Online HAProxy Documentation](https://cbonte.github.io/haproxy-dconv/)

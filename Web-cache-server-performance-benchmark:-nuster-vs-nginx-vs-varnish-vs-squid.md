@@ -103,12 +103,14 @@ vm.overcommit_memory           = 1
 Config files
 ============
 
+
 nuster, 1 core
 --------------
 
 ```
 global
     maxconn 1000000
+    # use `nuster cache on data-size 1g` if you are using a newer version
     cache on data-size 1g
     daemon
     tune.maxaccept -1

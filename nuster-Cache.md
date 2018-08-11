@@ -1,4 +1,4 @@
-NuSTER can be used as an HTTP proxy cache server like Varnish or Nginx to cache dynamic and static HTTP response.
+nuster can be used as an HTTP proxy cache server like Varnish or Nginx to cache dynamic and static HTTP response.
 
 * All features from HAProxy(HTTPS, HTTP/2, ACL, etc)
 * Extremely fast

@@ -147,6 +147,7 @@ nuster, all cores
 ```
 global
     maxconn 1000000
+    # use `nuster cache on data-size 1g` if you are using a newer version
     cache on data-size 1g
     daemon
     nbproc 12
@@ -168,6 +169,9 @@ frontend web1
 backend app1
     balance roundrobin
     mode http
+    # if you are using a newer version, use:
+    #  `nuster cache on'
+    # `nuster rule all ttl 0`
     filter cache on
     cache-rule all ttl 0
     server a2 10.0.0.129:8080

@@ -6,7 +6,7 @@ Download stable version from [Download](Download.md) page for production use, ot
 ## Build
 
 ```
-make TARGET=linux2628 USE_LUA=1 LUA_INC=/usr/include/lua5.3 USE_OPENSSL=1 USE_PCRE=1 USE_ZLIB=1
+make TARGET=linux-glibc USE_LUA=1 LUA_INC=/usr/include/lua5.3 USE_OPENSSL=1 USE_PCRE=1 USE_ZLIB=1
 make install PREFIX=/usr/local/nuster
 ```
 
@@ -22,8 +22,9 @@ A minimal config file: `nuster.cfg`
 
 ```
 global
-    nuster cache on data-size 100m uri /_nuster
+    nuster cache on data-size 100m
     nuster nosql on data-size 200m
+    master-worker
 defaults
     mode http
 frontend fe

@@ -3,7 +3,7 @@
 
 ```
 global
-    nuster cache on data-size 200m
+    nuster cache on data-size 200m dir /var/tmp/nuster
 frontend fe
     bind *:8080
     mode http

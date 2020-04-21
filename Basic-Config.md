@@ -2,7 +2,7 @@ Config file looks like
 
 ```
 global
-    nuster cache on data-size 100m uri /_nuster
+    nuster cache on data-size 100m
     nuster nosql on data-size 200m
 defaults
     mode http
